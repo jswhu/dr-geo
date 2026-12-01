@@ -1,6 +1,10 @@
-# DR-Geo plotting code
+# DR-Geo
 
-DR-Geo figure renderers for cross-LiDAR place recognition. They cover precision–recall curves, retrieval gains, ablations, method diagrams, confidence diagnostics and point-cloud visualizations. The repository contains plotting code and a runnable synthetic example. Reproducing a paper figure requires its frozen research inputs.
+This repository currently provides the plotting code for the DR-Geo paper. **We will open-source the DR-Geo descriptor implementation after the paper is published.**
+
+本仓库目前提供 DR-Geo 论文的绘图代码。论文正式见刊后，我们将开源 DR-Geo 描述符的源码。
+
+The scripts cover precision–recall curves, retrieval gains, ablations, method diagrams, confidence diagnostics and point-cloud visualizations. A synthetic example is included below. Reproducing a paper figure requires its frozen research inputs.
 
 ## Try the PR grid
 
